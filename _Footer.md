@@ -1,0 +1,1 @@
+Everything on this Wiki is 100% true and accurate based on Win-10 which the wiki was designed for. Please read the Wiki it has some very Useful and valuable data.
