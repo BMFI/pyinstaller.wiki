@@ -1,6 +1,6 @@
 Welcome to the pyinstaller wiki! I tried all the installation instructions and kept getting a circle jerk of errors. I am sure they were all good, but the instructions were One: From the past Two: they probably had a different software release in Win by date or version. Three: My computer is customized differently. So, if you have the same circle jerk of errors hopefully this may help?
 
-For Example, I had py 3.9 and py 2.7 on my machine then added py 3.6 to the path for netfilterqueue. Step one: after getting the circle jerk of errors I went back to Environment Variables and added python39 to User variables and path and also added python39.exe to the system variables path.
+For Example, Using Win 10, so I had py 3.9 and py 2.7 on my machine then added py 3.6 to the path for netfilterqueue. Step one: after getting the circle jerk of errors I went back to Environment Variables and added python39 to User variables and path and also added python39.exe to the system variables path.
 
 I followed all the instructions from many different sources and still got the circle jerk of errors.
 
