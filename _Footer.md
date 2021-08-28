@@ -1,1 +1,4 @@
 Everything on this Wiki is 100% true and accurate based on Win-10 which the wiki was designed for. Please read the Wiki it has some very useful and valuable data. For example, the wiki was designed for win-10 users having difficulty getting Pyinstaller to install. Besides, it is also designed for persons who customized their system with Py3.6 for Netfilterqueue. Please take the time to read and understand the wiki.
+Here we find reference to others who has had difficulty with Pyinstaller installation. For example:
+
+https://stackoverflow.com/search?q=Pyinstaller+installation
