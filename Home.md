@@ -4,6 +4,8 @@ For Example, Using Win 10, so I had py 3.9 and py 2.7 on my machine then added p
 
 I followed all the instructions from many different sources and still got the circle jerk of errors.
 
+Special note: If python3 does not work on your machine try python, py, or py3, but it was python3 for me. For example:
+
 Step2 was at the cmd >python3 -m pip install pyinstaller
 
 Step2 worked using the legacy installation. Maybe that was spurious? I doubt it. The problem was Build wheel error py27 and the circle jerk of errors.
