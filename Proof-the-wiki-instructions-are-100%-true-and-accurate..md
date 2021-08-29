@@ -1,5 +1,5 @@
 Here is a list of the Pymodules in my Win 10 PyInstaller was installed with the Instructions on github.com/BMFI/pyinstaller/wiki, notice the second from the top left List-1 PIL PyInstaller. You can list the python modules in Win 10 by goto the CMD C:>python3 then when you get Python3.9.6 or whatever version you have? If you got this far and this stuff does not work ask the good folks at PyInstaller for help or do some research on StackOverflow. Thanks and I hope you find some answers or develop a fix for your machine.
-Not the rows and columns word-wrapped from reading left top to bottom next column top to bottom. . . to take the left column and reading left to right as row instead of a column. when saved here at GitHub and are not in the original column order
+Note: the rows and columns word-wrapped from reading left top to bottom next column top to bottom. . . to take the left column and reading left to right as row instead of a column. when saved here at GitHub and are not in the original column order
 So,>>> help("modules")
 Use the above commands to check all modules installed in Win 10.
 
