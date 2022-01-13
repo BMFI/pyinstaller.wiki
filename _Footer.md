@@ -2,3 +2,5 @@ Everything on this Wiki is 100% true and accurate based on Win-10 which the wiki
 Here we find reference to others who has had difficulty with Pyinstaller installation. For example:
 
 https://stackoverflow.com/search?q=Pyinstaller+installation
+
+Warranty Disclaimer: Use at your own risk! BMFI or any person associated, affiliated or part of BMFI is not accountable or responsible for any harm done by you for using this code.
