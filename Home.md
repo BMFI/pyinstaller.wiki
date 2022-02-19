@@ -1,15 +1,37 @@
-Welcome to the pyinstaller wiki! I tried all the installation instructions and kept getting a circle jerk of errors. I am sure they were all good, but the instructions were One: From the past Two: they probably had a different software release in Win by date or version. Three: My computer is customized differently. So, if you have the same circle jerk of errors hopefully this may help?
+Welcome to the pyinstaller wiki! Here is what happens when I try and pip install pyinstaller on Win 10 py 3.9(2.7)
+pip install pyinstaller
+DEPRECATION: Python 2.7 reached the end of its life on January 1st, 2020. Please upgrade your Python as Python 2.7 is no longer maintained. pip 21.0 will drop support for Python 2.7 in January 2021. More details about Python 2 support in pip can be found at https://pip.pypa.io/en/latest/development/release-process/#python-2-support pip 21.0 will remove support for this functionality.
+Collecting pyinstaller
+  Using cached pyinstaller-4.1.tar.gz (3.5 MB)
+  Installing build dependencies ... done
+  Getting requirements to build wheel ... error
+  ERROR: Command errored out with exit status 1:
+   command: 'c:\python27\python.exe' 'C:\Python27\lib\site-packages\pip\_vendor\pep517\_in_process.py' get_requires_for_build_wheel 'c:\users\blackstarmaster\appdata\local\temp\tmpc53gku'
+       cwd: c:\users\blackstarmaster\appdata\local\temp\pip-install-hnqro2\pyinstaller
+  Complete output (19 lines):
+  Traceback (most recent call last):
+    File "C:\Python27\lib\site-packages\pip\_vendor\pep517\_in_process.py", line 280, in <module>
+      main()
+    File "C:\Python27\lib\site-packages\pip\_vendor\pep517\_in_process.py", line 263, in main
+      json_out['return_val'] = hook(**hook_input['kwargs'])
+    File "C:\Python27\lib\site-packages\pip\_vendor\pep517\_in_process.py", line 114, in get_requires_for_build_wheel
+      return hook(config_settings)
+    File "c:\users\blackstarmaster\appdata\local\temp\pip-build-env-me7_mf\overlay\Lib\site-packages\setuptools\build_meta.py", line 146, in get_requires_for_build_wheel
+      return self._get_build_requires(config_settings, requirements=['wheel'])
+    File "c:\users\blackstarmaster\appdata\local\temp\pip-build-env-me7_mf\overlay\Lib\site-packages\setuptools\build_meta.py", line 127, in _get_build_requires
+      self.run_setup()
+    File "c:\users\blackstarmaster\appdata\local\temp\pip-build-env-me7_mf\overlay\Lib\site-packages\setuptools\build_meta.py", line 243, in run_setup
+      self).run_setup(setup_script=setup_script)
+    File "c:\users\blackstarmaster\appdata\local\temp\pip-build-env-me7_mf\overlay\Lib\site-packages\setuptools\build_meta.py", line 142, in run_setup
+      exec(compile(code, __file__, 'exec'), locals())
+    File "setup.py", line 63
+      file=sys.stderr)
+          ^
+  SyntaxError: invalid syntax
+  ----------------------------------------
+ERROR: Command errored out with exit status 1: 'c:\python27\python.exe' 'C:\Python27\lib\site-packages\pip\_vendor\pep517\_in_process.py' get_requires_for_build_wheel 'c:\users\blackstarmaster\appdata\local\temp\tmpc53gku' Check the logs for full command output.
 
-For Example, Using Win 10, so I had py 3.9 and py 2.7 on my machine then added py 3.6 to the path for netfilterqueue. Step one: after getting the circle jerk of errors I went back to Environment Variables and added python39 to User variables and path and also added python39.exe to the system variables path.
-
-I followed all the instructions from many different sources and still got the circle jerk of errors.
-
-Special note: If python3 does not work on your machine try python, py, or py3, but it was python3 for me. For example:
-
-Step2 was at the cmd >python3 -m pip install pyinstaller
-
-Step2 worked using the legacy installation. Maybe that was spurious? I doubt it. The problem was Build wheel error py27 and the circle jerk of errors.
-I know not everyone has the same setup as mine(hardware and win version and date of release.) The same goes for pyinstaller some times all that stuff gets foiled in the machine with too many x's and o's. I tried the>python3 -m pip install before re-adding python39 to system and user path variables and that did not work on my machine. But it worked fine after adding python39 to the user and system env var path. Hopeful this can help anyone with the circle jerk of errors.
+C:\WINDOWS\system32>
 
 Anyone or any organization can use the BFMI agreement, so just copy and paste it in or on your code, program, or work. For instance:
 
